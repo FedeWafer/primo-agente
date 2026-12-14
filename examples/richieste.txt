@@ -1,0 +1,10 @@
+Dov'è il pacco ABC123?
+Dov'è il mio pacco?
+Controlla ABC123 e XYZ789
+Posso rimandare indietro un prodotto?
+Quanto dura la garanzia?
+Posso pagare con PayPal?
+Posso cambiare l'indirizzo dopo aver ordinato?
+Il prodotto SCARPE-ROSSE-42 è disponibile?
+Il prodotto SCARPE-VERDI-44 è disponibile?
+Il pacco CAT456 risulta consegnato, ma non ho ricevuto nulla e sono arrabbiato
